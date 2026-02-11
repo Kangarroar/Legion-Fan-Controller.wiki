@@ -1,5 +1,3 @@
-# General
-
 ## Fan Curve
 
 The fan curve is a 2D graph:
