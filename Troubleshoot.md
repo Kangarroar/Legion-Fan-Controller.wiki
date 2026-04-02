@@ -1,5 +1,6 @@
 ## Fan curves are not being applied
 
+### DEPRECATED
 ### 1. Check for `WinRing0.dll`
 Make sure `WinRing0.dll` is located inside the `FanControl/` folder.
 
